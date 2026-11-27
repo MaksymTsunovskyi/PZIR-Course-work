@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "author": "Variant 29 - Smart Workplace",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega", "top": 120, "left": 40, "attrs": {} },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir1", "top": -60, "left": 60, "attrs": {} },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir2", "top": -60, "left": 180, "attrs": {} },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir3", "top": -60, "left": 300, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": 10, "left": 420, "attrs": { "color": "red", "label": "desk-01" } },
+    { "type": "wokwi-led", "id": "led2", "top": 10, "left": 470, "attrs": { "color": "red", "label": "desk-02" } },
+    { "type": "wokwi-led", "id": "led3", "top": 10, "left": 520, "attrs": { "color": "red", "label": "desk-03" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 75, "left": 415, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 75, "left": 465, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 75, "left": 515, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "pir1:VCC", "mega:5V", "red", [ "v0" ] ],
+    [ "pir1:GND", "mega:GND.1", "black", [ "v0" ] ],
+    [ "pir1:OUT", "mega:2", "green", [ "v0" ] ],
+
+    [ "pir2:VCC", "mega:5V", "red", [ "v0" ] ],
+    [ "pir2:GND", "mega:GND.1", "black", [ "v0" ] ],
+    [ "pir2:OUT", "mega:3", "blue", [ "v0" ] ],
+
+    [ "pir3:VCC", "mega:5V", "red", [ "v0" ] ],
+    [ "pir3:GND", "mega:GND.1", "black", [ "v0" ] ],
+    [ "pir3:OUT", "mega:4", "orange", [ "v0" ] ],
+
+    [ "led1:A", "r1:1", "red", [ "v0" ] ],
+    [ "r1:2", "mega:8", "red", [ "v0" ] ],
+    [ "led1:C", "mega:GND.2", "black", [ "v0" ] ],
+
+    [ "led2:A", "r2:1", "red", [ "v0" ] ],
+    [ "r2:2", "mega:9", "red", [ "v0" ] ],
+    [ "led2:C", "mega:GND.2", "black", [ "v0" ] ],
+
+    [ "led3:A", "r3:1", "red", [ "v0" ] ],
+    [ "r3:2", "mega:10", "red", [ "v0" ] ],
+    [ "led3:C", "mega:GND.2", "black", [ "v0" ] ]
+  ]
+}

@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = "mega_pir_node/build/arduino.avr.mega/mega_pir_node.ino.hex"
+elf = "mega_pir_node/build/arduino.avr.mega/mega_pir_node.ino.elf"
+rfc2217ServerPort = 4000
